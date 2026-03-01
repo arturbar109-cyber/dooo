@@ -6,6 +6,7 @@
         {
             Console.WriteLine("Hello, World!");
             Console.WriteLine("Привет мир");
+            Console.WriteLine("Охае");У
         }
     }
 }
